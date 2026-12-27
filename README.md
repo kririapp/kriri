@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://kriri.app"><img src="https://img.shields.io/badge/Website-kriri.app-F97316?style=flat-square" alt="Website: kriri.app"></a>
   <a href="https://kriri.app"><img src="https://img.shields.io/badge/Get%20started-kriri.app-111827?style=flat-square" alt="Get started at kriri.app"></a>
-  <a href="mailto:support@kriri.app"><img src="https://img.shields.io/badge/Support-support%40kriri.app-2563EB?style=flat-square" alt="Support: support@kriri.app"></a>
+
 </p>
 
 <p align="center">
